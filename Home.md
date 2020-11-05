@@ -1,7 +1,14 @@
-### Welcome to the openhand_rits_01 wiki!
+## Welcome to the openhand_rits_01 wiki!
 
 This page provide related files to make a robotic hand in the following picture.
 
 ![Three-Fingered Robotic Hand ](https://github.com/francoismenez/openhand_rits_01/blob/main/3finger_front.jpg)
 
-[Manual to assemble the hand](https://github.com/francoismenez/openhand_rits_01/blob/main/3Dprinted_hand3F01.pdf)
+### Manual to assemble the hand
+[3Dprinted_hand3F01.pdf](https://github.com/francoismenez/openhand_rits_01/blob/main/3Dprinted_hand3F01.pdf)
+
+### Parts List
+[PartsList-PramoHand-3FNC.pdf](https://github.com/francoismenez/openhand_rits_01/blob/main/PartsList-PramoHand-3FNC.pdf)
+
+### STL files
+[In /STLfiles](https://github.com/francoismenez/openhand_rits_01/blob/main/STLfiles)
