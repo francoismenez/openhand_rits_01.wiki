@@ -4,6 +4,10 @@ This page provide related files to make a robotic hand in the following picture.
 
 ![Three-Fingered Robotic Hand ](https://github.com/francoismenez/openhand_rits_01/blob/main/3finger_front.jpg)
 
+### Motion in Youtube
+![](https://youtu.be/XFkQdlZ016U)
+
+
 ### Manual to assemble the hand
 [3Dprinted_hand3F01.pdf](https://github.com/francoismenez/openhand_rits_01/blob/main/3Dprinted_hand3F01.pdf)
 
