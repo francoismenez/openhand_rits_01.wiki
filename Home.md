@@ -16,4 +16,5 @@ This page provide related files to make a robotic hand in the following picture.
 
 ### STL files
 [In /STLfiles](https://github.com/francoismenez/openhand_rits_01/blob/main/STLfiles)
+
 This STL files were optimally designed to print the parts with Afinia 480. Parts printed by other 3D printers might not nicely be assembled.   
